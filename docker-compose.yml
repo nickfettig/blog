@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  ghost:
+    image: ghost:latest
+    container_name: ghost
+    restart: unless-stopped
+
+    ports:
+      - "2368:2368"
+
+    env_file:
+      - .env
+
+    environment:
+      NODE_ENV: production
+
+    volumes:
+      - ghost_content:/var/lib/ghost/content
+
+volumes:
+  ghost_content: # note to self: uses existing volume instead of creating new one
+    external: true

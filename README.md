@@ -1,0 +1,3 @@
+standard `docker compose up`
+
+I included the .env I use in `.env_example`. This was lowkey a hassle to get working correctly so hopefully I can help somebody with my setup. @ghost please make your docker home-setup documentation better...
